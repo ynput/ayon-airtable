@@ -57,7 +57,7 @@ class AirtableServiceSettings(BaseSettingsModel):
         "See more at:https://support.airtable.com/docs/"
         "creating-personal-access-tokens"
     ))
-    poll_interval: int = SettingsField(title="Poll Interval")
+    poll_interval: int = SettingsField(0, title="Poll Interval")
 
 
 class AirtableSettings(BaseSettingsModel):
